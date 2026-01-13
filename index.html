@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | Light for Productivity</title>
+    <style>
+        :root {
+            --primary: #1a202c;
+            --accent: #f6ad55;
+            --light: #f7fafc;
+        }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; color: #333; background: var(--light); }
+        header { background: var(--primary); color: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .hero { padding: 80px 5%; text-align: center; background: white; }
+        .hero h1 { font-size: 3rem; color: var(--primary); }
+        .btn { background: var(--accent); color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+        .features { display: flex; gap: 20px; padding: 50px 5%; justify-content: center; }
+        .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 300px; text-align: center; }
+        footer { background: var(--primary); color: white; text-align: center; padding: 20px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><strong>LUMINA</strong></div>
+    </header>
+
+    <section class="hero">
+        <h1>Work with the light of tomorrow.</h1>
+        <p>The first smart lamp that syncs with your body's natural rhythm.</p>
+        <img src="lumina-lamp.png" alt="Lumina Lamp" style="width: 100%; max-width: 500px; border-radius: 10px; margin-top: 20px;">
+        <br><br>
+       <a href="thankyou.html" class="btn">Pre-Order Now</a>
+    </section>
+
+    <section class="features">
+        <div class="card">
+            <h3>Focus Mode</h3>
+            <p>Cool blue light to increase alertness during the morning.</p>
+        </div>
+        <div class="card">
+            <h3>Relax Mode</h3>
+            <p>Warm amber tones to protect your sleep in the evening.</p>
+        </div>
+    </section>
+
+    <footer id="buy">
+        <p>&copy; 2026 Lumina Tech. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
